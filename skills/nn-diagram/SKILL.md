@@ -1,6 +1,6 @@
 ---
 name: nn-diagram
-description: Write, edit and check diagrams in the nn-diagram format (*.diagram.jsx, JSX + Tailwind), and render them to SVG/PNG/PDF. Use when asked to draw, redraw, convert (e.g. from a figure, screenshot or sketch) or modify a *.diagram.jsx diagram: flowcharts, system and architecture diagrams, neural-network figures.
+description: "Write, edit and check diagrams in the nn-diagram format (*.diagram.jsx, JSX + Tailwind), and render them to SVG/PNG/PDF. Use when asked to draw, redraw, convert (e.g. from a figure, screenshot or sketch) or modify a *.diagram.jsx diagram: flowcharts, system and architecture diagrams, neural-network figures."
 license: Apache-2.0
 compatibility: Uses the nn-diagram CLI through npx (needs Node.js); rendering needs Chrome, Edge or Chromium.
 ---
